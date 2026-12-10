@@ -1,6 +1,0 @@
-Model,Params (M),Paper mAP50-95,Replikasi mAP50-95,Selisih mAP50-95,Paper mAP50,Replikasi mAP50,Selisih mAP50,Paper latency (ms),Latency T4 FP16 b1 (ms)
-YOLO-Master-EsMoE-N,2.69,42.4,42.8,0.4,59.2,59.3,0.1,1.62,25.97
-YOLO-Master-v0.1-N,7.55,42.4,43.1,0.7,59.2,59.7,0.5,1.62,25.08
-YOLOv10n,2.78,38.5,38.5,0.0,53.8,53.7,-0.1,1.84,12.07
-YOLO11n,2.62,39.4,39.4,0.0,55.3,55.3,0.0,1.5,11.22
-YOLO12n,2.6,40.6,40.6,0.0,56.7,56.6,-0.1,1.64,16.98
