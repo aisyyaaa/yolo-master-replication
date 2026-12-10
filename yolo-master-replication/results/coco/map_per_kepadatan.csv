@@ -1,0 +1,4 @@
+Kelompok,n_gambar,YOLO-Master-EsMoE-N,YOLO-Master-v0.1-N,YOLOv10n,YOLO11n,YOLO12n,Delta EsMoE-N vs YOLO11n,Delta v0.1-N vs YOLO11n
+Jarang (1-3 objek),2062,59.0,60.1,56.3,57.2,58.7,1.8,2.9
+Sedang (4-10),1692,46.4,46.4,41.4,42.3,44.1,4.0,4.1
+Padat (>10),1198,34.3,35.1,30.6,30.9,31.5,3.5,4.3
