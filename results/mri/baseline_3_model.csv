@@ -1,0 +1,4 @@
+Model,Params (M),Precision,Recall,mAP50,mAP50-95,Inference (ms/img),Train time (min)
+YOLO-Master-N,7.52,0.941,0.951,0.975,0.735,11.2,44.4
+YOLO11n,2.59,0.968,0.935,0.98,0.749,5.3,19.1
+YOLO11s,9.43,0.981,0.935,0.987,0.75,12.1,41.5

@@ -1,0 +1,4 @@
+LoRA rank,Repo mAP50,Replikasi mAP50,Repo mAP50-95,Replikasi mAP50-95,Repo waktu (mnt),Replikasi waktu (mnt),Repo VRAM (GB),Replikasi VRAM (GB),Epoch
+4,0.5232,0.9765,0.3863,0.7239,6.8,12.8,1.01,9.53,13
+8,0.5133,0.9651,0.3692,0.7085,6.58,12.7,1.03,9.59,13
+16,0.4989,0.9698,0.3744,0.7134,6.89,12.8,1.08,9.72,13

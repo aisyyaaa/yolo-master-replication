@@ -1,0 +1,10 @@
+Eksperimen,Epoch,mAP50,mAP50-95,Precision,Recall
+Repo: LoRA r=4 (dilaporkan),-,0.5232,0.3863,,
+Replikasi: LoRA r=4,13,0.9765,0.7239,,
+Baseline: full fine-tune default,50,0.975,0.735,0.941,0.951
+Resep MRI (berhenti karena batas waktu),48,0.9869,0.7107,0.9664,0.9352
+Resep MRI + TTA,48,0.985,0.6933,0.9592,0.9593
+EsMoE-S + resep MRI (berhenti karena batas waktu),18,0.9512,0.6697,0.9314,0.8837
+EsMoE-S + resep MRI + TTA,18,0.9514,0.6721,0.8808,0.9013
+"Resep MRI, 80 epoch penuh",80,0.9872,0.7256,0.9742,0.9215
+"Model demo (full fine-tune default, dilatih ulang)",50,0.985,0.738,0.924,0.951

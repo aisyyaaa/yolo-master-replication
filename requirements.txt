@@ -1,0 +1,8 @@
+gradio>=4.0
+opencv-python
+numpy
+torch
+pandas
+matplotlib
+pycocotools
+peft
